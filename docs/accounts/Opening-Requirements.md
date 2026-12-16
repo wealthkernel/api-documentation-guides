@@ -8,7 +8,10 @@ tags: [Accounts]
 Each Account has its own set of requirements, listed below, that must be validated before the account can be opened. On top of the requirements below, adult parties (including the registered contact for a JISA, or parent / guardian for a SIPP) must also pass KYC checks. When using Due Diligence Outsourcing, the checks required are outlined in the [Outsourcing Due Diligence guide](/docs/guides/87a361e53d017-due-diligence-outsourcing#due-diligence-and-accounts)
 
 <!-- theme: info -->
-> These requirements are up to date as of 2025-03-28.
+> These requirements are up to date as of 2026-12-16.
+
+<!-- theme: info -->
+> A person (including the registered contact for a JISA, or the member for a SIPP) must still be a UK tax resident, but can also be a tax resident in other countries. If they are, they must have a [`TIN` identifier](/docs/api/0349f5acf3325-identifier-types#tax-identification-numbers) for each non-UK tax residency. A `TIN` is not required for the UK tax residency.
 
 ## GIA
 
