@@ -4,9 +4,6 @@ tags: [Outbound Transfers]
 
 # Outbound transfer basics
 
-<!-- theme: warning -->
-> Outbound transfers are currently in beta, and are only available in sandbox.
-
 ## What is an outbound transfer?
 
 An outbound transfer is a transfer of an existing account currently managed by WealthKernel (on your behalf) to an external provider. This can be initiated in a couple of ways:
@@ -45,7 +42,7 @@ Outbound transfers will transfer the entire account out to a new provider, inclu
 
 ## Availability over API
 
-Currently, you can only retrieve outbound transfers over the API. We do not have endpoints for requesting outbound transfers, and our API is only deployed in sandbox. We aim to deploy this into production in the future when the API is out of beta.
+Currently, you can only retrieve outbound transfers over the API. We do not have endpoints for requesting outbound transfers.
 
 ## Webhooks
 
